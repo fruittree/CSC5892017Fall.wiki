@@ -1,1 +1,0 @@
-Copyright bxiao@american.edu
